@@ -1,5 +1,7 @@
 # MeloSynthiaAI
 
+> 🏆 **Hackathon winner** — prize-winning team project. Gaurav Kumar ([@ARtoRiAs10](https://github.com/ARtoRiAs10)) contributed 16 commits to the upstream repo ([AYUSHMAN0503/MeloSynthiaAI](https://github.com/AYUSHMAN0503/MeloSynthiaAI)); this is my fork. Original project by Ayushman Mohanty & team.
+
 ![Alt text](logo/melosynthia-ai-high-resolution-logo-color-on-transparent-background.png)
 
 Theme no 5: 🤖AI (Artificial Intelligence)
